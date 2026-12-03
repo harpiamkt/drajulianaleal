@@ -34,7 +34,7 @@ function TreatmentsDropdown() {
     }} onKeyDown={(event) => {
       if (event.key === 'Escape') setOpen(false)
     }}>
-      <button type="button" aria-expanded={open} aria-controls="menu-tratamentos" onClick={() => setOpen((value) => !value)} className="flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground">
+      <button type="button" aria-expanded={open} aria-controls="menu-tratamentos" onClick={() => setOpen(true)} className="flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground">
         Tratamentos
         <ChevronDown className={`size-4 transition-transform duration-300 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
       </button>

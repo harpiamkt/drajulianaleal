@@ -1,5 +1,7 @@
 import { ArrowUpRight, Clock3, MapPin, Phone } from 'lucide-react'
 import Image from 'next/image'
+import Link from 'next/link'
+import { CookieConsent } from '@/components/cookie-consent'
 import { MagneticButton } from '@/components/motion/magnetic-button'
 import { Reveal } from '@/components/motion/reveal'
 import { CLINIC, WHATSAPP_URL } from '@/lib/treatments'
@@ -48,9 +50,13 @@ export function SiteFooter() {
           <div className="inline-block w-fit rounded-xl bg-[#FAF9F6] px-4 py-2.5">
             <Image src="/images/logo-juliana-leal.jpg" alt="Juliana Leal" width={469} height={199} className="h-12 w-auto" />
           </div>
-          <p className="md:max-w-2xl md:text-right">© 2026 Dra. Juliana Martins Leal · Médica Dermatologista · CRM-RJ 52.90544-5 / RQE 25039 · Publicidade médica em conformidade com as normas do CFM.</p>
+          <div className="flex flex-col gap-3 md:items-end">
+            <Link href="/politica-de-privacidade" className="w-fit underline underline-offset-4 hover:text-primary-foreground">Política de Privacidade</Link>
+            <p className="md:max-w-2xl md:text-right">© 2026 Dra. Juliana Martins Leal · Médica Dermatologista · CRM-RJ 52.90544-5 / RQE 25039 · Publicidade médica em conformidade com as normas do CFM.</p>
+          </div>
         </div>
       </div>
+      <CookieConsent />
     </footer>
   )
 }

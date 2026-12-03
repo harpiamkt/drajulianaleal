@@ -9,12 +9,12 @@ import { Indications } from '@/components/treatment/indications'
 import { ProcessSteps } from '@/components/treatment/process-steps'
 import { TreatmentAuthority } from '@/components/treatment/treatment-authority'
 import { TreatmentHero } from '@/components/treatment/treatment-hero'
-import { getTreatment, treatmentAliasSlugs, treatments } from '@/lib/treatments'
+import { getTreatment, treatments } from '@/lib/treatments'
 
 type Props = { params: Promise<{ slug: string }> }
 
 export function generateStaticParams() {
-  return [...treatments.map((treatment) => treatment.slug), ...treatmentAliasSlugs].map((slug) => ({ slug }))
+  return treatments.map((treatment) => ({ slug: treatment.slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

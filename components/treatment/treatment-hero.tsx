@@ -82,7 +82,7 @@ export function TreatmentHero({ treatment }: { treatment: Treatment }) {
             transition={{ duration: 1, delay: 0.3, ease }}
             className="flex flex-col items-start gap-4"
           >
-            <MagneticButton href={WHATSAPP_URL} external dataGtm="whatsapp-cta">
+            <MagneticButton href={WHATSAPP_URL} external dataGtm="whatsapp-tratamento">
               Agendar consulta pelo WhatsApp
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </MagneticButton>

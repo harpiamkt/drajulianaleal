@@ -1,7 +1,5 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Playfair_Display, Plus_Jakarta_Sans } from 'next/font/google'
-import Script from 'next/script'
 import { WhatsAppFloat } from '@/components/whatsapp-float'
 import { CLINIC } from '@/lib/treatments'
 import './globals.css'
@@ -90,16 +88,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="pt-BR" className={`${playfair.variable} ${jakarta.variable} bg-background`}>
       <head>
-        <Script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN3M6WP7" />
-        <Script id="gtm-setup" strategy="beforeInteractive">
-          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}
-        </Script>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       </head>
       <body className="font-sans antialiased">
         {children}
         <WhatsAppFloat />
-        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
