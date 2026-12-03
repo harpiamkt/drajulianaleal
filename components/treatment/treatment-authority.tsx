@@ -14,8 +14,8 @@ export function TreatmentAuthority({ authority }: { authority: Treatment['author
           />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-blush">
             <Image
-              src="/images/juliana-leal-consultorio.jpg"
-              alt="Dra. Juliana Martins Leal em seu consultório em Ipanema"
+              src="/images/5_sobre-dra-juliana.webp"
+              alt="Dra. Juliana Martins Leal em seu consultório"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
               className="object-cover object-top"

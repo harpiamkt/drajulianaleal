@@ -37,7 +37,7 @@ export function Hero() {
             transition={{ duration: 1, delay: 0.1, ease }}
             className="mb-7 font-serif text-[43px] leading-[1.05] text-balance"
           >
-            Médicos da pele, de verdade: ciência, critério e acolhimento
+            Dermatologista em Ipanema: ciência, critério e acolhimento
           </motion.h1>
 
           <motion.p
@@ -55,11 +55,11 @@ export function Hero() {
             transition={{ duration: 1, delay: 0.3, ease }}
             className="mb-8 flex flex-wrap items-center gap-4"
           >
-            <MagneticButton href="https://wa.me/5521995936539?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal." external className="px-8 py-3 text-base md:py-4">
+            <MagneticButton href="https://wa.me/5521995936539?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal." external dataGtm="whatsapp-cta" className="px-8 py-3 text-base md:py-4">
               Agendar Consulta
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </MagneticButton>
-            <MagneticButton href="#tratamientos" variant="outline" className="px-8 py-3 text-base md:py-4">
+            <MagneticButton href="#tratamentos" variant="outline" className="px-8 py-3 text-base md:py-4">
               Conheça os tratamentos
             </MagneticButton>
           </motion.div>
@@ -77,8 +77,7 @@ export function Hero() {
                 <Star key={index} className="size-4 fill-primary text-primary" aria-hidden="true" />
               ))}
             </span>
-            <span>5,0</span>
-            <span>3 Avaliações Google</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=Dra.+Juliana+Leal+Dermatologista+Ipanema+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">5,0 ★ no Google</a>
           </motion.div>
         </div>
 
@@ -94,8 +93,8 @@ export function Hero() {
               className="absolute inset-0 origin-top-left will-change-transform"
             >
               <Image
-                src="/images/recepcao-juliana-leal.jpg"
-                alt="Recepção do consultório da Dra. Juliana Leal, em Ipanema"
+                src="/images/2_hero-dra-juliana.webp"
+                alt="Dra. Juliana Leal, dermatologista em Ipanema"
                 fill
                 priority
                 sizes="(min-width: 768px) 50vw, 100vw"

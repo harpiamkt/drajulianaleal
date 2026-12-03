@@ -63,7 +63,7 @@ function TreatmentCard({
               ))}
             </ul>
             <Link
-              href={`/tratamientos/${treatment.slug}`}
+              href={`/tratamentos/${treatment.slug}`}
               className="inline-flex w-fit items-center gap-2 border-b border-primary/30 pb-1 text-sm font-medium transition-colors hover:border-bronze hover:text-bronze"
             >
               Saiba mais
@@ -82,7 +82,7 @@ export function Treatments() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end end'] })
 
   return (
-    <section id="tratamientos" className="px-4 pb-24 md:px-6 md:pb-32">
+    <section id="tratamentos" className="px-4 pb-24 md:px-6 md:pb-32">
       <div className="mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col gap-4 md:mb-16 md:flex-row md:items-end md:justify-between">
           <Reveal className="flex flex-col gap-4">

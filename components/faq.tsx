@@ -11,7 +11,7 @@ const homeFaqs: FaqItem[] = [
   { q: 'As consultas são com hora marcada em Ipanema?', a: 'Sim. O atendimento é realizado com hora marcada, de segunda a sexta-feira, das 9h às 17h, no consultório em Ipanema.' },
   { q: 'A clínica atende casos de imunodermatologia?', a: 'Sim. A consulta pode avaliar doenças inflamatórias e autoimunes da pele. As opções de tratamento são discutidas individualmente.' },
   { q: 'Como funciona a cosmiatria?', a: 'A cosmiatria começa com avaliação médica. As possibilidades, riscos, benefícios e cuidados são explicados antes de qualquer procedimento, com atenção à naturalidade.' },
-  { q: 'Quais são as formas de pagamento?', a: 'As formas de pagamento e informações sobre valores podem ser consultadas diretamente com a equipe no momento do agendamento.' },
+  { q: 'A clínica atende convênios? Como funciona o pagamento?', a: 'Atendemos exclusivamente de forma particular e emitimos toda a documentação necessária para solicitação de reembolso junto ao seu plano de saúde.' },
   { q: 'Onde fica o consultório?', a: 'Rua Visconde de Pirajá, 550, Sala 313 — Ipanema, Rio de Janeiro - RJ, CEP 22410-002.' },
 ]
 

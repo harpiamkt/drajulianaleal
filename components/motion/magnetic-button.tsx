@@ -19,6 +19,7 @@ type MagneticButtonProps = {
   variant?: Variant
   className?: string
   external?: boolean
+  dataGtm?: string
 }
 
 export function MagneticButton({
@@ -27,6 +28,7 @@ export function MagneticButton({
   variant = 'solid',
   className,
   external,
+  dataGtm,
 }: MagneticButtonProps) {
   const reduceMotion = useReducedMotion()
   const x = useMotionValue(0)
@@ -49,6 +51,7 @@ export function MagneticButton({
   return (
     <motion.a
       href={href}
+      data-gtm={dataGtm}
       target={external ? '_blank' : undefined}
       rel={external ? 'noopener noreferrer' : undefined}
       onMouseMove={handleMove}

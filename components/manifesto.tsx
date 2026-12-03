@@ -5,7 +5,7 @@ import { useRef } from 'react'
 import { Reveal } from '@/components/motion/reveal'
 
 const text =
-  '«Nenhum tratamento começa apenas com uma receita. Ele começa entendendo quem está do outro lado — conduzindo cada paciente com atenção, acolhimento, critério e estratégia, respeitando todas as pessoas e fases da vida.»'
+  '“Nenhum tratamento começa apenas com uma receita. Ele começa entendendo quem está do outro lado — conduzindo cada paciente com atenção, acolhimento, critério e estratégia, respeitando todas as pessoas e fases da vida.”'
 
 function Word({
   word,
