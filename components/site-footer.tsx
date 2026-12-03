@@ -1,0 +1,51 @@
+import { ArrowUpRight, Clock3, MapPin, Phone } from 'lucide-react'
+import Image from 'next/image'
+import { MagneticButton } from '@/components/motion/magnetic-button'
+import { Reveal } from '@/components/motion/reveal'
+import { CLINIC, WHATSAPP_URL } from '@/lib/treatments'
+
+export function SiteFooter() {
+  return (
+    <footer id="contato" className="bg-primary px-4 pt-24 pb-10 text-primary-foreground md:px-6 md:pt-32">
+      <div className="mx-auto flex max-w-6xl flex-col gap-16">
+        <Reveal className="flex flex-col items-start gap-10 md:flex-row md:items-end md:justify-between">
+          <div className="flex max-w-2xl flex-col gap-5">
+            <span className="text-xs font-medium tracking-[0.25em] text-champagne uppercase">CONSULTAS EM IPANEMA</span>
+            <h2 className="font-serif text-5xl leading-[1.05] text-balance md:text-7xl">Cuidado dermatológico com escuta e critério</h2>
+            <p className="max-w-md leading-relaxed text-primary-foreground/80">Agende sua consulta com a Dra. Juliana Leal.</p>
+          </div>
+          <MagneticButton href={WHATSAPP_URL} variant="light" external>
+            Agendar Consulta
+            <ArrowUpRight className="size-4" aria-hidden="true" />
+          </MagneticButton>
+        </Reveal>
+
+        <div className="grid gap-8 border-t border-primary-foreground/15 pt-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="flex gap-3">
+            <MapPin className="mt-0.5 size-5 shrink-0 text-champagne" aria-hidden="true" />
+            <address className="leading-relaxed text-primary-foreground/85 not-italic">{CLINIC.addressLine1}<br />{CLINIC.addressLine2}</address>
+          </div>
+          <div className="flex gap-3">
+            <Phone className="mt-0.5 size-5 shrink-0 text-champagne" aria-hidden="true" />
+            <a href={CLINIC.phoneHref} className="leading-relaxed text-primary-foreground/85 hover:text-primary-foreground">Telefone / WhatsApp<br />{CLINIC.phoneDisplay}</a>
+          </div>
+          <div className="flex gap-3">
+            <Clock3 className="mt-0.5 size-5 shrink-0 text-champagne" aria-hidden="true" />
+            <p className="leading-relaxed text-primary-foreground/85">Segunda a sexta-feira, das 9h às 17h<br />(atendimento com hora marcada)</p>
+          </div>
+          <div className="flex gap-3">
+            <ArrowUpRight className="mt-0.5 size-5 shrink-0 text-champagne" aria-hidden="true" />
+            <a href="https://instagram.com/dra_julianaleal" target="_blank" rel="noopener noreferrer" className="leading-relaxed text-primary-foreground/85 hover:text-primary-foreground">@dra_julianaleal</a>
+          </div>
+        </div>
+
+        <div className="flex flex-col gap-6 border-t border-primary-foreground/15 pt-8 text-sm text-primary-foreground/75 md:flex-row md:items-center md:justify-between">
+          <div className="inline-block w-fit rounded-xl bg-[#FAF9F6] px-4 py-2.5">
+            <Image src="/images/logo-juliana-leal.jpg" alt="Juliana Leal" width={469} height={199} className="h-12 w-auto" />
+          </div>
+          <p className="md:max-w-2xl md:text-right">© 2026 Dra. Juliana Martins Leal · Médica Dermatologista · CRM-RJ 52.90544-5 / RQE 25039 · Publicidade médica em conformidade com as normas do CFM.</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
