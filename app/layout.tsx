@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     template: '%s | Dra. Juliana Leal',
   },
   description: 'Dermatologista em Ipanema, Rio de Janeiro. Dermatologia clínica, imunodermatologia e cosmiatria com ciência, critério e acolhimento.',
+  keywords: ['dermatologista em Ipanema', 'dermatologista no Rio de Janeiro', 'dermatologia clínica', 'imunodermatologia', 'cosmiatria', 'Dra. Juliana Martins Leal'],
   applicationName: 'Dra. Juliana Leal Dermatologia',
   authors: [{ name: 'Dra. Juliana Martins Leal' }],
   creator: 'Dra. Juliana Martins Leal',

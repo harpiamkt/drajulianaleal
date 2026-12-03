@@ -21,10 +21,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const treatment = getTreatment(slug)
   if (!treatment) return {}
+  const pageUrl = `https://julianalealdermatologia.com.br/tratamentos/${slug}`
+  const imageUrl = `https://julianalealdermatologia.com.br${treatment.image.src}`
+
   return {
     title: treatment.seo.title,
     description: treatment.seo.description,
-    alternates: { canonical: `/tratamentos/${slug}` },
+    keywords: [
+      treatment.category,
+      treatment.title,
+      'dermatologista em Ipanema',
+      'dermatologia no Rio de Janeiro',
+      ...treatment.card.items,
+    ],
+    alternates: { canonical: pageUrl },
+    openGraph: {
+      type: 'article',
+      locale: 'pt_BR',
+      url: pageUrl,
+      siteName: 'Dra. Juliana Leal Dermatologia',
+      title: treatment.seo.title,
+      description: treatment.seo.description,
+      images: [{ url: imageUrl, alt: treatment.image.alt }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: treatment.seo.title,
+      description: treatment.seo.description,
+      images: [{ url: imageUrl, alt: treatment.image.alt }],
+    },
   }
 }
 
@@ -33,8 +58,45 @@ export default async function TreatmentPage({ params }: Props) {
   const treatment = getTreatment(slug)
   if (!treatment) notFound()
 
+  const pageUrl = `https://julianalealdermatologia.com.br/tratamentos/${slug}`
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'MedicalWebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: treatment.seo.title,
+        description: treatment.seo.description,
+        inLanguage: 'pt-BR',
+        about: { '@id': 'https://julianalealdermatologia.com.br/#physician' },
+        primaryImageOfPage: `https://julianalealdermatologia.com.br${treatment.image.src}`,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://julianalealdermatologia.com.br/' },
+          { '@type': 'ListItem', position: 2, name: 'Tratamentos', item: 'https://julianalealdermatologia.com.br/#tratamentos' },
+          { '@type': 'ListItem', position: 3, name: treatment.title, item: pageUrl },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: treatment.faqs.map(({ q, a }) => ({
+          '@type': 'Question',
+          name: q,
+          acceptedAnswer: { '@type': 'Answer', text: a },
+        })),
+      },
+    ],
+  }
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
+      />
       <SiteHeader />
       <main>
         <TreatmentHero treatment={treatment} />

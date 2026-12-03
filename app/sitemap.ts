@@ -1,18 +1,17 @@
 import type { MetadataRoute } from 'next'
+import { treatments } from '@/lib/treatments'
 
 const baseUrl = 'https://julianalealdermatologia.com.br'
 const routes = [
-  '/',
-  '/tratamentos/cosmiatria-avancada',
-  '/tratamentos/imunodermatologia',
-  '/tratamentos/dermatologia-clinica-inclusiva',
-  '/tratamentos/psoriase',
-  '/tratamentos/hidradenite-supurativa',
-  '/tratamentos/dermatite-atopica',
-  '/tratamentos/dermatologia-pessoas-trans',
-  '/politica-de-privacidade',
+  { path: '/', priority: 1, changeFrequency: 'weekly' as const },
+  ...treatments.map(({ slug }) => ({ path: `/tratamentos/${slug}`, priority: 0.8, changeFrequency: 'monthly' as const })),
+  { path: '/politica-de-privacidade', priority: 0.3, changeFrequency: 'yearly' as const },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map((route) => ({ url: `${baseUrl}${route}`, changeFrequency: route === '/' ? 'weekly' : 'monthly', priority: route === '/' ? 1 : 0.7 }))
+  return routes.map(({ path, priority, changeFrequency }) => ({
+    url: `${baseUrl}${path}`,
+    changeFrequency,
+    priority,
+  }))
 }

@@ -10,7 +10,10 @@ import { Testimonials } from '@/components/testimonials'
 import { Treatments } from '@/components/treatments'
 import type { Metadata } from 'next'
 
-export const metadata: Metadata = { alternates: { canonical: '/' } }
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+  openGraph: { url: '/' },
+}
 
 export default function Page() {
   return (
