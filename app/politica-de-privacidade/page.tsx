@@ -37,7 +37,7 @@ const sections = [
     title: 'Cookies, Google Tag Manager e Google Analytics',
     paragraphs: [
       'Cookies são pequenos arquivos armazenados no navegador. O site utiliza um cookie próprio para registrar sua escolha sobre cookies de análise por até 180 dias. Cookies estritamente necessários ao funcionamento podem ser utilizados sem consentimento quando permitidos pela legislação.',
-      'Com sua autorização, o Google Tag Manager (GTM-KN3M6WP7) pode carregar tags de mensuração, incluindo Google Analytics. O site também utiliza Vercel Analytics para compreender a navegação. Essas ferramentas podem coletar identificadores e dados de navegação e utilizar cookies próprios. Sem consentimento, as ferramentas de análise não são carregadas por este site.',
+      'O Google Tag Manager (GTM-KN3M6WP7) é carregado para gerenciar tags. Por padrão, o modo de consentimento mantém o armazenamento de análise e publicidade negado; após sua autorização, o armazenamento de análise é habilitado. O site também ativa Vercel Analytics após o consentimento. As ferramentas podem coletar identificadores e dados de navegação e utilizar cookies próprios.',
       'Você pode aceitar ou recusar os cookies de análise no aviso exibido no site. Também pode bloquear ou apagar cookies nas configurações do navegador. A retirada do consentimento não afeta tratamentos realizados antes dela.',
     ],
   },

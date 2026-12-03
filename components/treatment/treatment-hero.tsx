@@ -6,7 +6,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useRef } from 'react'
 import { MagneticButton } from '@/components/motion/magnetic-button'
-import { WHATSAPP_URL, type Treatment } from '@/lib/treatments'
+import type { Treatment } from '@/lib/treatments'
 import { cn } from '@/lib/utils'
 
 const ease = [0.22, 1, 0.36, 1] as const
@@ -82,7 +82,7 @@ export function TreatmentHero({ treatment }: { treatment: Treatment }) {
             transition={{ duration: 1, delay: 0.3, ease }}
             className="flex flex-col items-start gap-4"
           >
-            <MagneticButton href={WHATSAPP_URL} external dataGtm="whatsapp-tratamento">
+            <MagneticButton href="https://wa.me/5521995936539" external dataGtm="whatsapp-tratamento">
               Agendar consulta pelo WhatsApp
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </MagneticButton>

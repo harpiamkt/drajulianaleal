@@ -144,7 +144,7 @@ export const treatments: Treatment[] = [
     slug: 'psoriase',
     title: 'Tratamento da Psoríase',
     category: 'Psoríase',
-    image: { src: '/images/imunodermatologia-editorial.png', alt: 'Ambiente clínico para avaliação dermatológica de condições inflamatórias da pele' },
+    image: { src: '/images/psoriase-cuidado-editorial.png', alt: 'Aplicação cuidadosa de hidratante na pele sob luz natural, sem mostrar o rosto' },
     card: { description: 'Avaliação individual da psoríase em placas, ungueal e do couro cabeludo, com opções terapêuticas discutidas em conjunto.', items: ['Psoríase em placas', 'Psoríase ungueal', 'Couro cabeludo', 'Terapias sistêmicas'] },
     hero: { subtitle: 'Cuidado individualizado para psoríase em placas, ungueal e do couro cabeludo. A consulta considera extensão, sintomas, histórico e impacto na qualidade de vida.' },
     process: { title: 'Um plano adequado à sua condição', intro: 'A psoríase pode se manifestar de diferentes formas e intensidades. A avaliação dermatológica orienta o diagnóstico e a escolha entre cuidados tópicos, terapias sistêmicas e imunobiológicos quando indicados.', steps: [
@@ -166,7 +166,7 @@ export const treatments: Treatment[] = [
     slug: 'hidradenite-supurativa',
     title: 'Hidradenite Supurativa',
     category: 'Hidradenite supurativa',
-    image: { src: '/images/imunodermatologia-editorial.png', alt: 'Ambiente de consulta dermatológica para avaliação clínica individualizada' },
+    image: { src: '/images/hidradenite-consultorio-editorial.png', alt: 'Detalhe de consultório dermatológico acolhedor com instrumentos clínicos em tons neutros' },
     card: { description: 'Diagnóstico precoce e acompanhamento clínico para manejo de crises, sintomas e impacto na qualidade de vida.', items: ['Diagnóstico precoce', 'Controle de crises', 'Cuidado multidisciplinar', 'Qualidade de vida'] },
     hero: { subtitle: 'Acompanhamento acolhedor para reconhecer a hidradenite supurativa, manejar crises e construir um plano clínico atento à saúde e à qualidade de vida.' },
     process: { title: 'Reconhecer, tratar e acompanhar', intro: 'A hidradenite supurativa é uma condição inflamatória crônica que pode causar nódulos, abscessos e cicatrizes em áreas de dobra. O diagnóstico e o manejo oportunos podem ajudar a reduzir o impacto da doença.', steps: [
@@ -188,7 +188,7 @@ export const treatments: Treatment[] = [
     slug: 'dermatite-atopica',
     title: 'Dermatite Atópica',
     category: 'Dermatite atópica',
-    image: { src: '/images/dermatologia-clinica-editorial.png', alt: 'Consulta dermatológica para cuidado clínico da pele' },
+    image: { src: '/images/dermatite-hidratacao-editorial.png', alt: 'Aplicação de hidratante dermatológico para cuidado da barreira cutânea, sem mostrar o rosto' },
     card: { description: 'Acompanhamento para adultos e crianças com foco no controle dos sintomas, barreira cutânea e terapias modernas.', items: ['Adultos e crianças', 'Barreira cutânea', 'Controle de sintomas', 'Terapias modernas'] },
     hero: { subtitle: 'Cuidado dermatológico para dermatite atópica em adultos e crianças, com atenção à barreira cutânea, aos sintomas e às necessidades de cada fase da vida.' },
     process: { title: 'Cuidado contínuo para a pele', intro: 'A dermatite atópica pode causar ressecamento, coceira e períodos de exacerbação. O plano combina cuidados diários e tratamentos indicados após avaliação clínica.', steps: [
@@ -210,7 +210,7 @@ export const treatments: Treatment[] = [
     slug: 'dermatologia-pessoas-trans',
     title: 'Dermatologia para Pessoas Trans',
     category: 'Dermatologia inclusiva',
-    image: { src: '/images/dermatologia-clinica-editorial.png', alt: 'Espaço de atendimento dermatológico acolhedor e inclusivo' },
+    image: { src: '/images/3_detalhe-consultorio.webp', alt: 'Detalhe acolhedor do consultório da Dra. Juliana Leal em Ipanema' },
     card: { description: 'Acompanhamento dermatológico especializado e acolhedor, atento às necessidades da pele durante a terapia hormonal.', items: ['Acolhimento e respeito', 'Acne e testosterona', 'Pele e pelos', 'Cuidado individual'] },
     hero: { subtitle: 'Acompanhamento dermatológico respeitoso para pessoas trans, com atenção à acne associada à testosterona e aos cuidados com a pele e os pelos durante a terapia hormonal.' },
     process: { title: 'Um espaço de cuidado e respeito', intro: 'As mudanças da pele e dos pelos podem acompanhar a terapia hormonal e variar de pessoa para pessoa. A consulta considera sua história, objetivos, privacidade e necessidades de saúde.', steps: [

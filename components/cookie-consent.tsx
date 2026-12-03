@@ -4,40 +4,32 @@ import { Analytics } from '@vercel/analytics/next'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 
-const consentCookie = 'juliana-leal-cookie-consent'
-const tagManagerId = 'GTM-KN3M6WP7'
+const consentStorage = 'juliana-leal-cookie-consent'
 
 type ConsentState = 'checking' | 'unset' | 'accepted' | 'rejected'
 
+type ConsentValue = 'granted' | 'denied'
+
 declare global {
   interface Window {
-    dataLayer?: Array<Record<string, unknown>>
+    gtag?: (...args: unknown[]) => void
   }
-}
-
-function loadTagManager() {
-  if (document.getElementById('google-tag-manager')) return
-  window.dataLayer = window.dataLayer || []
-  window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' })
-  const script = document.createElement('script')
-  script.id = 'google-tag-manager'
-  script.async = true
-  script.src = `https://www.googletagmanager.com/gtm.js?id=${tagManagerId}`
-  document.head.appendChild(script)
 }
 
 export function CookieConsent() {
   const [consent, setConsent] = useState<ConsentState>('checking')
 
   useEffect(() => {
-    const savedConsent = document.cookie
-      .split('; ')
-      .find((cookie) => cookie.startsWith(`${consentCookie}=`))
-      ?.split('=')[1]
+    const savedConsent = window.localStorage.getItem(consentStorage)
 
     if (savedConsent === 'accepted') {
       setConsent('accepted')
-      loadTagManager()
+      window.gtag?.('consent', 'update', {
+        analytics_storage: 'granted',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+      })
     } else if (savedConsent === 'rejected') {
       setConsent('rejected')
     } else {
@@ -46,9 +38,15 @@ export function CookieConsent() {
   }, [])
 
   function chooseConsent(choice: 'accepted' | 'rejected') {
-    document.cookie = `${consentCookie}=${choice}; max-age=${60 * 60 * 24 * 180}; path=/; SameSite=Lax; Secure`
+    window.localStorage.setItem(consentStorage, choice)
+    const value: ConsentValue = choice === 'accepted' ? 'granted' : 'denied'
+    window.gtag?.('consent', 'update', {
+      analytics_storage: value,
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+    })
     setConsent(choice)
-    if (choice === 'accepted') loadTagManager()
   }
 
   if (consent === 'accepted') return process.env.NODE_ENV === 'production' ? <Analytics /> : null
@@ -73,7 +71,7 @@ export function CookieConsent() {
           Recusar análise
         </button>
         <button type="button" onClick={() => chooseConsent('accepted')} className="rounded-full bg-primary px-4 py-2.5 text-sm text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-          Aceitar cookies
+          Aceitar
         </button>
       </div>
     </aside>

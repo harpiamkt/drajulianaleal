@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { CookieConsent } from '@/components/cookie-consent'
 import { MagneticButton } from '@/components/motion/magnetic-button'
 import { Reveal } from '@/components/motion/reveal'
-import { CLINIC, WHATSAPP_URL } from '@/lib/treatments'
+import { CLINIC, treatments, WHATSAPP_URL } from '@/lib/treatments'
 
 export function SiteFooter() {
   return (
@@ -40,6 +40,21 @@ export function SiteFooter() {
             <a href="https://instagram.com/dra_julianaleal" target="_blank" rel="noopener noreferrer" className="leading-relaxed text-primary-foreground/85 hover:text-primary-foreground">@dra_julianaleal</a>
           </div>
         </div>
+
+        <nav aria-label="Tratamentos" className="flex flex-col gap-4 border-t border-primary-foreground/15 pt-8">
+          <h2 className="font-serif text-2xl">Tratamentos</h2>
+          <ul className="flex flex-wrap gap-x-6 gap-y-3">
+            {treatments
+              .filter((treatment) => ['psoriase', 'hidradenite-supurativa', 'dermatite-atopica', 'dermatologia-pessoas-trans'].includes(treatment.slug))
+              .map((treatment) => (
+                <li key={treatment.slug}>
+                  <Link href={`/tratamentos/${treatment.slug}`} className="text-sm text-primary-foreground/80 underline underline-offset-4 transition-colors hover:text-primary-foreground">
+                    {treatment.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </nav>
 
         <div className="overflow-hidden rounded-3xl border border-primary-foreground/15">
           <iframe title="Mapa do consultório da Dra. Juliana Leal em Ipanema" src="https://www.google.com/maps?q=Rua+Visconde+de+Piraj%C3%A1+550+Sala+313+Ipanema+Rio+de+Janeiro&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="h-64 w-full border-0" />

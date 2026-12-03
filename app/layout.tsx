@@ -88,6 +88,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="pt-BR" className={`${playfair.variable} ${jakarta.variable} bg-background`}>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' }); window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });`,
+          }}
+        />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KN3M6WP7" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       </head>
       <body className="font-sans antialiased">
