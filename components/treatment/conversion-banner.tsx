@@ -12,7 +12,7 @@ export function ConversionBanner({ banner }: { banner: Treatment['banner'] }) {
             <p className="font-serif text-3xl leading-tight text-balance">{banner.title}</p>
             <p className="text-muted-foreground">{banner.text}</p>
           </div>
-          <MagneticButton href="#contato" className="shrink-0">
+          <MagneticButton href="https://wa.me/5521995936539?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal." external dataGtm="whatsapp-cta" className="shrink-0">
             Agendar consulta
             <ArrowUpRight className="size-4" aria-hidden="true" />
           </MagneticButton>

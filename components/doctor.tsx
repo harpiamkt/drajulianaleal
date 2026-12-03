@@ -22,12 +22,12 @@ export const DOCTOR_BIO =
 
 export function Doctor() {
   return (
-    <section id="equipo" className="bg-blush px-4 py-24 md:px-6 md:py-32">
+    <section id="equipe" className="bg-blush px-4 py-24 md:px-6 md:py-32">
       <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2 md:gap-16">
         <Reveal>
           <div className="w-full overflow-hidden rounded-3xl bg-transparent">
             <Image
-              src="/images/juliana-leal-consultorio.jpg"
+              src="/images/5_sobre-dra-juliana.webp"
               alt="Dra. Juliana Martins Leal em seu consultório"
               width={1080}
               height={1080}
@@ -66,7 +66,20 @@ export function Doctor() {
           </ul>
 
           <Reveal>
-            <MagneticButton href={WHATSAPP_URL} external>
+            <figure className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-center gap-4 overflow-hidden rounded-3xl border border-primary/10 bg-background p-3">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+                <Image src="/images/16_congresso-dra-juliana.webp" alt="Dra. Juliana Leal palestrando em um congresso médico" fill sizes="(min-width: 768px) 25vw, 45vw" className="object-cover" />
+              </div>
+              <figcaption className="flex flex-col gap-2 px-2">
+                <span className="text-xs font-medium tracking-[0.18em] text-bronze uppercase">FORMAÇÃO CONTÍNUA</span>
+                <span className="font-serif text-lg leading-snug">Ciência em constante atualização</span>
+                <span className="text-sm leading-relaxed text-muted-foreground">Participação em congressos e eventos médicos.</span>
+              </figcaption>
+            </figure>
+          </Reveal>
+
+          <Reveal>
+            <MagneticButton href={WHATSAPP_URL} external dataGtm="whatsapp-cta">
               Agendar consulta
             </MagneticButton>
           </Reveal>

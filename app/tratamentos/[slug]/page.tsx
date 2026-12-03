@@ -9,12 +9,12 @@ import { Indications } from '@/components/treatment/indications'
 import { ProcessSteps } from '@/components/treatment/process-steps'
 import { TreatmentAuthority } from '@/components/treatment/treatment-authority'
 import { TreatmentHero } from '@/components/treatment/treatment-hero'
-import { getTreatment, treatments } from '@/lib/treatments'
+import { getTreatment, treatmentAliasSlugs, treatments } from '@/lib/treatments'
 
 type Props = { params: Promise<{ slug: string }> }
 
 export function generateStaticParams() {
-  return treatments.map((t) => ({ slug: t.slug }))
+  return [...treatments.map((treatment) => treatment.slug), ...treatmentAliasSlugs].map((slug) => ({ slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: treatment.seo.title,
     description: treatment.seo.description,
+    alternates: { canonical: `/tratamentos/${slug}` },
   }
 }
 
@@ -45,7 +46,7 @@ export default async function TreatmentPage({ params }: Props) {
         <Faq
           items={treatment.faqs}
           eyebrow={treatment.title}
-          title="Dudas sobre el tratamiento"
+          title="Dúvidas sobre o tratamento"
         />
       </main>
       <SiteFooter />

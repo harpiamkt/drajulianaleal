@@ -1,4 +1,4 @@
-export const WHATSAPP_URL = 'https://wa.me/5521995936539?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal.'
+export const WHATSAPP_URL = 'https://wa.me/5521995936539?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal.'
 
 export const CLINIC = {
   name: 'Dra. Juliana Martins Leal',
@@ -34,8 +34,8 @@ export const treatments: Treatment[] = [
     title: 'Cosmiatria Avançada e Rejuvenescimento',
     category: 'Cosmiatria avançada',
     image: {
-      src: '/images/cosmiatria-editorial.png',
-      alt: 'Detalhe editorial de cuidado facial com luz natural suave e pele de textura real',
+      src: '/images/4_procedimentos-cosmiatria.webp',
+      alt: 'Dra. Juliana Leal em consultório durante um procedimento de cosmiatria',
     },
     card: {
       description: 'Protocolos individualizados com foco em naturalidade, qualidade da pele e envelhecimento saudável, respeitando os traços de cada paciente.',
@@ -142,6 +142,16 @@ export const treatments: Treatment[] = [
   },
 ]
 
+const treatmentAliases: Record<string, string> = {
+  psoriase: 'imunodermatologia',
+  'hidradenite-supurativa': 'imunodermatologia',
+  'dermatite-atopica': 'imunodermatologia',
+  'dermatologia-pessoas-trans': 'dermatologia-clinica-inclusiva',
+}
+
+export const treatmentAliasSlugs = Object.keys(treatmentAliases)
+
 export function getTreatment(slug: string) {
-  return treatments.find((t) => t.slug === slug)
+  const resolvedSlug = treatmentAliases[slug] ?? slug
+  return treatments.find((treatment) => treatment.slug === resolvedSlug)
 }
