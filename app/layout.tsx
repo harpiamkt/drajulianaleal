@@ -9,6 +9,12 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakart
 const siteUrl = 'https://julianalealdermatologia.com.br'
 const heroImage = `${siteUrl}/images/2_hero-dra-juliana.webp`
 const favicon = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23F9F8F6%22/%3E%3Ctext x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2230%22 fill=%22%23545446%22%3EJL%3C/text%3E%3C/svg%3E'
+const officeHours = {
+  '@type': 'OpeningHoursSpecification',
+  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+  opens: '08:00',
+  closes: '20:00',
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -54,6 +60,7 @@ const structuredData = {
       image: heroImage,
       telephone: '+5521995936539',
       identifier: [CLINIC.credentials],
+      openingHoursSpecification: [officeHours],
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Rua Visconde de Pirajá, 550, Sala 313',
@@ -72,6 +79,7 @@ const structuredData = {
       image: heroImage,
       telephone: '+5521995936539',
       medicalSpecialty: 'Dermatology',
+      openingHoursSpecification: [officeHours],
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Rua Visconde de Pirajá, 550, Sala 313',
