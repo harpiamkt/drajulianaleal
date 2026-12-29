@@ -1,4 +1,4 @@
-export const WHATSAPP_URL = 'https://wa.me/5521995936539?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal.'
+export const WHATSAPP_URL = 'https://wa.me/5521995936539?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal.'
 
 export const CLINIC = {
   name: 'Dra. Juliana Martins Leal',
