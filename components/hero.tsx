@@ -5,6 +5,7 @@ import { useRef } from 'react'
 import { ArrowUpRight, Diamond, MapPin, Star } from 'lucide-react'
 import Image from 'next/image'
 import { MagneticButton } from '@/components/motion/magnetic-button'
+import { WHATSAPP_URL } from '@/lib/treatments'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -55,7 +56,7 @@ export function Hero() {
             transition={{ duration: 1, delay: 0.3, ease }}
             className="mb-8 flex flex-wrap items-center gap-4"
           >
-            <MagneticButton href="https://wa.me/5521995936539?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Juliana%20Leal." external dataGtm="whatsapp-cta" className="px-8 py-3 text-base md:py-4">
+            <MagneticButton href={WHATSAPP_URL} external dataGtm="whatsapp-cta" className="px-8 py-3 text-base md:py-4">
               Agendar Consulta
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </MagneticButton>

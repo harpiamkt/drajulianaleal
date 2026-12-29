@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
-import { CLINIC } from '@/lib/treatments'
+import { CLINIC, WHATSAPP_URL } from '@/lib/treatments'
 
 export const metadata: Metadata = {
   title: 'Política de Privacidade e Cookies',
@@ -94,7 +94,7 @@ export default function PrivacyPolicyPage() {
         <section className="flex flex-col gap-3">
           <h2 className="font-serif text-2xl">Canal de contato e privacidade</h2>
           <p className="leading-relaxed text-muted-foreground">Para dúvidas, solicitações relacionadas aos seus dados ou para falar com a clínica, entre em contato pelo WhatsApp: {CLINIC.whatsappDisplay}. Ao iniciar a conversa, você será direcionado à plataforma WhatsApp, sujeita aos próprios termos e políticas.</p>
-          <a href="https://wa.me/5521995936539" target="_blank" rel="noopener noreferrer" data-gtm="whatsapp-cta" className="w-fit text-sm underline underline-offset-4">Falar com a clínica pelo WhatsApp</a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-gtm="whatsapp-cta" className="w-fit text-sm underline underline-offset-4">Falar com a clínica pelo WhatsApp</a>
         </section>
         <Link href="/" className="w-fit text-sm underline underline-offset-4">Voltar à página inicial</Link>
       </main>

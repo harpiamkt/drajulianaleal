@@ -1,7 +1,7 @@
 import { ArrowUpRight } from 'lucide-react'
 import { MagneticButton } from '@/components/motion/magnetic-button'
 import { Reveal } from '@/components/motion/reveal'
-import type { Treatment } from '@/lib/treatments'
+import { WHATSAPP_URL, type Treatment } from '@/lib/treatments'
 
 export function ConversionBanner({ banner }: { banner: Treatment['banner'] }) {
   return (
@@ -12,7 +12,7 @@ export function ConversionBanner({ banner }: { banner: Treatment['banner'] }) {
             <p className="font-serif text-3xl leading-tight text-balance">{banner.title}</p>
             <p className="text-muted-foreground">{banner.text}</p>
           </div>
-          <MagneticButton href="https://wa.me/5521995936539" external dataGtm="whatsapp-tratamento" className="shrink-0">
+          <MagneticButton href={WHATSAPP_URL} external dataGtm="whatsapp-tratamento" className="shrink-0">
             Agendar consulta
             <ArrowUpRight className="size-4" aria-hidden="true" />
           </MagneticButton>
