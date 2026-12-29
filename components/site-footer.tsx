@@ -68,6 +68,12 @@ export function SiteFooter() {
           <div className="flex flex-col gap-3 md:items-end">
             <Link href="/politica-de-privacidade" className="w-fit underline underline-offset-4 hover:text-primary-foreground">Política de Privacidade</Link>
             <p className="md:max-w-2xl md:text-right">© 2026 Dra. Juliana Martins Leal · Médica Dermatologista · CRM-RJ 52.90544-5 / RQE 25039 · Publicidade médica em conformidade com as normas do CFM.</p>
+            <p className="text-xs text-primary-foreground/60 md:text-right">
+              Desenvolvimento por:{' '}
+              <a href="https://medicgrowth.com.br/?utm_source=drajulianaleal&utm_medium=referral&utm_campaign=website_footer" target="_blank" rel="noopener noreferrer" className="underline decoration-primary-foreground/30 underline-offset-4 transition-colors hover:text-primary-foreground">
+                Medic Growth
+              </a>
+            </p>
           </div>
         </div>
       </div>
