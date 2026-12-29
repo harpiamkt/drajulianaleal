@@ -33,7 +33,7 @@ export function SiteFooter() {
           </div>
           <div className="flex gap-3">
             <Clock3 className="mt-0.5 size-5 shrink-0 text-champagne" aria-hidden="true" />
-            <p className="leading-relaxed text-primary-foreground/85">Segunda a sexta-feira, das 9h às 17h<br />(atendimento com hora marcada)</p>
+            <p className="leading-relaxed text-primary-foreground/85">Segunda a sábado, das 8h às 20h<br />(atendimento com hora marcada)</p>
           </div>
           <div className="flex gap-3">
             <ArrowUpRight className="mt-0.5 size-5 shrink-0 text-champagne" aria-hidden="true" />

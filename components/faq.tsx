@@ -8,7 +8,7 @@ import { Reveal } from '@/components/motion/reveal'
 type FaqItem = { q: string; a: string }
 
 const homeFaqs: FaqItem[] = [
-  { q: 'As consultas são com hora marcada em Ipanema?', a: 'Sim. O atendimento é realizado com hora marcada, de segunda a sexta-feira, das 9h às 17h, no consultório em Ipanema.' },
+  { q: 'As consultas são com hora marcada em Ipanema?', a: 'Sim. O atendimento é realizado com hora marcada, de segunda a sábado, das 8h às 20h, no consultório em Ipanema.' },
   { q: 'A clínica atende casos de imunodermatologia?', a: 'Sim. A consulta pode avaliar doenças inflamatórias e autoimunes da pele. As opções de tratamento são discutidas individualmente.' },
   { q: 'Como funciona a cosmiatria?', a: 'A cosmiatria começa com avaliação médica. As possibilidades, riscos, benefícios e cuidados são explicados antes de qualquer procedimento, com atenção à naturalidade.' },
   { q: 'A clínica atende convênios? Como funciona o pagamento?', a: 'Atendemos exclusivamente de forma particular e emitimos toda a documentação necessária para solicitação de reembolso junto ao seu plano de saúde.' },

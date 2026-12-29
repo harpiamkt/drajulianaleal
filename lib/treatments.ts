@@ -134,7 +134,7 @@ export const treatments: Treatment[] = [
     banner: { title: 'Sua saúde da pele merece atenção', text: 'Agende uma consulta dermatológica com hora marcada em Ipanema.' },
     authority: { title: 'Dermatologia com acolhimento', points: ['Cuidado ético e baseado em evidências científicas.', 'Atenção a diferentes identidades e fases da vida.', 'Comunicação clara e respeito à autonomia.'] },
     faqs: [
-      { q: 'A consulta é com hora marcada?', a: 'Sim. O atendimento é realizado com hora marcada, de segunda a sexta-feira, das 9h às 17h.' },
+      { q: 'A consulta é com hora marcada?', a: 'Sim. O atendimento é realizado com hora marcada, de segunda a sábado, das 8h às 20h.' },
       { q: 'A dermatologia clínica também avalia cabelos e unhas?', a: 'Sim. A consulta pode incluir queixas relacionadas à pele, aos cabelos e às unhas.' },
       { q: 'A clínica oferece atendimento inclusivo?', a: 'O atendimento busca acolher todas as pessoas com respeito à identidade, à privacidade e às necessidades individuais.' },
     ],
